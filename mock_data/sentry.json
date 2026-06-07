@@ -1,0 +1,34 @@
+[
+  {
+    "issueId": "SENTRY-1042",
+    "errorMessage": "TypeError: Cannot read properties of undefined (reading 'id')",
+    "project": "client-portal",
+    "assignedTo": "Sarah Chen",
+    "severity": "warning",
+    "status": "unresolved"
+  },
+  {
+    "issueId": "SENTRY-1087",
+    "errorMessage": "Database connection pool exhausted — max connections reached",
+    "project": "billing-api",
+    "assignedTo": "Marcus Rivera",
+    "severity": "critical",
+    "status": "unresolved"
+  },
+  {
+    "issueId": "SENTRY-0991",
+    "errorMessage": "Unhandled promise rejection in webhook handler",
+    "project": "integrations-service",
+    "assignedTo": "Priya Patel",
+    "severity": "critical",
+    "status": "resolved"
+  },
+  {
+    "issueId": "SENTRY-1103",
+    "errorMessage": "Memory leak detected in background job processor",
+    "project": "analytics-worker",
+    "assignedTo": "James Okafor",
+    "severity": "warning",
+    "status": "unresolved"
+  }
+]
