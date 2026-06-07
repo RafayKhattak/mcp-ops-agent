@@ -2,6 +2,17 @@
 
 **Automated Agency Operations via Claude MCP**
 
+## 📺 Demo Video
+
+
+
+https://github.com/user-attachments/assets/2c5137a8-631f-4c06-82e5-ca914393a88a
+
+
+
+
+
+
 ## Overview
 
 A custom Model Context Protocol (MCP) server that connects Claude directly to WebWork (time tracking) and Sentry (error tracking). This tool allows Claude to autonomously generate real-time engineering health reports, cross-reference developer activity with open production bugs, and surface operational bottlenecks without manual project management.
